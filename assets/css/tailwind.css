@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Your global styles can go below */
+:root {
+  color-scheme: light dark;
+}
+
+html, body, #__nuxt {
+  height: 100%;
+}
