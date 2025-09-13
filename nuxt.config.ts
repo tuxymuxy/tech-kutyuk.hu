@@ -10,15 +10,6 @@ export default defineNuxtConfig({
     '@nuxtjs/tailwindcss',
   ],
   app: {
-    head: {
-      title: 'Tech Site',
-      meta: [
-        { name: 'description', content: 'A tech-focused website built with Nuxt 3 and Tailwind CSS.' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      ],
-      link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-      ],
-    },
+    pageTransition: { name: 'page', mode: 'out-in' }
   }
 })
