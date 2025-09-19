@@ -14,10 +14,19 @@
                 <Icon name="ep:microphone" size="32px"/>Fifine AmpliGame A6V
             </li>
             <li class="flex items-center gap-3">
+                <Icon name="ep:microphone" size="32px"/>No Name Csiptetős Mikrofon
+            </li>
+            <li class="flex items-center gap-3">
                 <Icon name="hugeicons:software" size="32px"/>Final Cut Pro
             </li>
             <li class="flex items-center gap-3">
                 <Icon name="iconoir:light-bulb" size="32px"/>Ring Light
+            </li>
+            <li class="flex items-center gap-3">
+                <Icon name="radix-icons:align-bottom" size="32px"/>Hama Star 62
+            </li>
+            <li class="flex items-center gap-3">
+                <Icon name="material-symbols:headphones-outline" size="32px"/>Marshall Major IV
             </li>
             <li class="flex items-center gap-3">
                 <Icon name="icon-park-outline:chopping-board" size="32px"/>Late 2013 15" Macbook Pro
@@ -39,7 +48,16 @@
                 <Icon name="ri:ram-line" size="32px"/>2×8GB DDR4 2133MHz
             </li>
             <li class="flex items-center gap-3">
-                <Icon name="ix:cogwheel" size="32px"/>Windows 11 Pro
+                <Icon name="solar:ssd-square-linear" size="32px"/>Micron 256GB NVMe SSD
+            </li>
+            <li class="flex items-center gap-3">
+                <Icon name="solar:ssd-square-linear" size="32px"/>WD Green 240GB SSD
+            </li>
+            <li class="flex items-center gap-3">
+                <Icon name="solar:ssd-square-linear" size="32px"/>Hitachi 300GB HDD
+            </li>
+            <li class="flex items-center gap-3">
+                <Icon name="akar-icons:gear" size="32px"/>Windows 10 Professional
             </li>
         </ul>
     </div>

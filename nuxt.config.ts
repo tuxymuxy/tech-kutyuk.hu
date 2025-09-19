@@ -16,12 +16,12 @@ export default defineNuxtConfig({
         { id: 'description', name: 'description', content: "Ezen a csatornán tech cuccokat tesztelek. Emellett hobbi szinten foglalkozom az elektronikával, de ne vedd készpénznek, ahogy csinálom! " },
         // Open Graph / Facebook
         { id: 'og:type', property: 'og:type', content: 'website' },
-        { id: 'og:url', property: 'og:url', content: 'https://tech-kutyuk.hu' },
+        { id: 'og:url', property: 'og:url', content: 'https://tk-preview.tuxy.dev' },
         { id: 'og:title', property: 'og:title', content: "Tech Kütyük" },
         { id: 'og:description', property: 'og:description', content: "Ezen a csatornán tech cuccokat tesztelek. Emellett hobbi szinten foglalkozom az elektronikával, de ne vedd készpénznek, ahogy csinálom! " },
         // Twitter
         { id: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
-        { id: 'twitter:url', name: 'twitter:url', content: 'https://tech-kutyuk.hu' },
+        { id: 'twitter:url', name: 'twitter:url', content: 'https://tk-preview.tuxy.dev' },
         { id: 'twitter:title', name: 'twitter:title', content: "Tech Kütyük" },
         { id: 'twitter:description', name: 'twitter:description', content: "Ezen a csatornán tech cuccokat tesztelek. Emellett hobbi szinten foglalkozom az elektronikával, de ne vedd készpénznek, ahogy csinálom! " },
         // Other Meta Tags
