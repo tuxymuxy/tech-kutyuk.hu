@@ -22,4 +22,7 @@
   opacity: 0;
   filter: blur(1rem);
 }
+*{
+  font-family: Lato;
+}
 </style>

@@ -12,7 +12,7 @@
         <ul v-if="files.length" class="space-y-2">
           <li v-for="file in files" :key="file">
             <a
-              :href="`/uploads/${file}`"
+              :href="`/api/download/${file}`"
               class="text-blue-400 hover:underline"
               target="_blank"
               rel="noopener"
